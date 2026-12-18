@@ -1,0 +1,50 @@
+{
+  "departure_hour": 9,
+  "segments": [
+    {
+      "name": "Cliff Gate",
+      "km": 18,
+      "viewpoint": 92,
+      "tide_safe_from": 7,
+      "tide_safe_until": 17,
+      "exposure": 80,
+      "parking": 12
+    },
+    {
+      "name": "Harbour Bend",
+      "km": 12,
+      "viewpoint": 78,
+      "tide_safe_from": 6,
+      "tide_safe_until": 19,
+      "exposure": 35,
+      "parking": 40
+    },
+    {
+      "name": "Dune Straight",
+      "km": 22,
+      "viewpoint": 64,
+      "tide_safe_from": 8,
+      "tide_safe_until": 16,
+      "exposure": 55,
+      "parking": 25
+    },
+    {
+      "name": "Lighthouse Point",
+      "km": 9,
+      "viewpoint": 97,
+      "tide_safe_from": 9,
+      "tide_safe_until": 15,
+      "exposure": 70,
+      "parking": 8
+    },
+    {
+      "name": "Estuary Crossing",
+      "km": 15,
+      "viewpoint": 71,
+      "tide_safe_from": 7,
+      "tide_safe_until": 18,
+      "exposure": 28,
+      "parking": 55
+    }
+  ]
+}
