@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Tests, demo and chart
+        run: |
+          chmod +x bin/ara1875
+          cargo test
+          cargo build --release
+          ./bin/ara1875 demo
+          ./bin/ara1875 plan exemplo/segments.json
+          ./bin/ara1875 grafico /tmp/ara1875-grafico.svg
+          diff assets/grafico.svg /tmp/ara1875-grafico.svg
